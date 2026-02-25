@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="GestorNominasTest" project="edu.JUnitNominas" tests="4" started="4" failures="0" errors="0" ignored="0">
+  <testsuite name="controladores.GestorNominasTest" time="0.025" displayname="GestorNominasTest" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorNominasTest]">
+    <testcase name="horasExtra" classname="controladores.GestorNominasTest" time="0.022" displayname="horasExtra()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorNominasTest]/[method:horasExtra()]"/>
+    <testcase name="parametrosPositivos" classname="controladores.GestorNominasTest" time="0.001" displayname="parametrosPositivos()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorNominasTest]/[method:parametrosPositivos()]"/>
+    <testcase name="sueldoBrutoMenos2000" classname="controladores.GestorNominasTest" time="0.0" displayname="sueldoBrutoMenos2000()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorNominasTest]/[method:sueldoBrutoMenos2000()]"/>
+    <testcase name="parametrosNegativostest" classname="controladores.GestorNominasTest" time="0.001" displayname="parametrosNegativostest()" uniqueid="[engine:junit-jupiter]/[class:controladores.GestorNominasTest]/[method:parametrosNegativostest()]"/>
+  </testsuite>
+</testrun>
