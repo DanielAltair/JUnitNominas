@@ -22,6 +22,7 @@ class GestorNominasTest {
 		
 		assertEquals(3655, gn.calcularSalarioNeto(1500, 50, 40));
 		assertEquals(0, gn.calcularSalarioNeto(0, 0, 0));
+		assertEquals(1755.63, gn.calcularSalarioNeto(1500.70, 3, 40));
 	}
 	
 	@Test

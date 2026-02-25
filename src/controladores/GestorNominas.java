@@ -27,8 +27,7 @@ public class GestorNominas {
 	    double sueldoBruto = base;
 
 	         sueldoBruto += (anios * 50);
-	         //4000
-	         //250
+	 
 	    if (horasExtra > 10) {
 	        //horasExtra = 0; codigo corregido
 	    	horasExtra = 10;
